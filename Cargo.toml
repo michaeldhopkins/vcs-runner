@@ -6,7 +6,6 @@ rust-version = "1.91"
 description = "Subprocess runner for jj and git with retry, timeouts, repo detection, and structured output parsing"
 license = "MIT OR Apache-2.0"
 repository = "https://github.com/michaeldhopkins/vcs-runner"
-homepage = "https://github.com/michaeldhopkins/vcs-runner"
 readme = "README.md"
 keywords = ["jujutsu", "jj", "git", "subprocess", "vcs"]
 categories = ["development-tools"]
