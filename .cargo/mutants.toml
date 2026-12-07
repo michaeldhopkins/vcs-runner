@@ -1,5 +1,8 @@
 # cargo-mutants configuration. Method: the `rust-mutation-testing` skill; this crate's
 # sweep, score and exclusions are in AGENTS.md "Mutation testing".
+# local-mutants: audited 2026-11-24 (D6176)
+
+exclude_re = []
 
 exclude_globs = [
     # Test-only (`#[cfg(all(test, feature = "jj-parse"))]`): the per-jj-version fixture
